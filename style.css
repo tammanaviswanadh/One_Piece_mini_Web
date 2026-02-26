@@ -1,0 +1,101 @@
+.col{
+    color:white;
+    text-align: center;
+    font-size: 18px;
+    float:left;
+    margin-top:5px;
+    padding-bottom: 10px;
+}
+
+
+.but{
+    padding-right: 5px;
+    padding-top: 5px;
+    padding-bottom: 6px;
+    text-align: center;
+}
+.move{
+    padding-right:15px;
+    padding-bottom:5px;
+    padding-top:25px;
+}
+.ven2{
+    padding-left: 550px;
+    padding-top: 100px;
+}
+.ven{
+    background-image: url(3.png);
+    height:500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:black;
+    padding-top:50px;
+    padding-left:70px;
+}
+
+.row2{
+    background-image: url(kk.png);
+    height:500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color:black;
+    padding-top:50px;
+    padding-left:70px;
+}
+
+.magnify{
+    transition: transform.2s;
+}
+.magnify:hover{
+    transform: scale(1.1);
+}
+.youtube{
+    width: 100%;
+    float: left;
+}
+.you{
+    float: left;
+    width: 50%;
+    font-style: italic;
+    font-size: 18px;
+
+}
+.tube{
+    float: right;
+    width: 50px;
+    padding-right:550px;
+}
+.yt{
+    width: 100%;
+    float: left;
+}
+.y{
+    float: right;
+    width: 45%;
+    font-style: italic;
+    font-size: 18px;
+
+}
+.t{
+    float: left;
+    width: 50px;
+    padding-right:550px;
+}
+.ab{
+    width: 100%;
+    float: left;
+}
+.a{
+    float: left;
+    width: 50%;
+    font-style: italic;
+    font-size: 18px;
+
+}
+.b{
+    float: right;
+    width: 50px;
+    padding-right:550px;
+}
